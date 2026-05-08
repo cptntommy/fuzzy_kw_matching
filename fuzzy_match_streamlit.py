@@ -26,7 +26,7 @@ def calculate_relevance(df, kw_col, url_col):
     return df
 
 
-st.title("🎯 Keyword URL Relevance Scorer")
+st.title("Keyword & URL Relevance Scorer")
 st.markdown("Upload a CSV file to check how well your keywords match your landing pages.")
 
 # 1. File Uploader
